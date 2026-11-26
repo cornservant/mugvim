@@ -735,7 +735,7 @@ function M:plugin_obsidian()
                         require("obsidian").setup({
                             legacy_commands = false,
                             workspaces = vim.g.mugvim_obsidian_workspaces or {},
-                            picker = { name = "snacks.pick" },
+                            picker = { name = "snacks.picker" },
                         })
                     end
                 end
